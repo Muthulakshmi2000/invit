@@ -88,7 +88,7 @@ header {
 }
 
 .home-bg {
-    background-image: url(/image/home-bg.avif);
+    background-image: url("../image/home-bg.avif");
     background-repeat: no-repeat;
     background-size: cover;
     height: 800px;
@@ -139,6 +139,24 @@ header {
 
 .cards p {
     font-size: 1.5rem;
+}
+
+.container-3 {
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    grid-template-rows: auto;
+}
+
+.card-layout {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: auto;
+}
+
+.card-layouts {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: auto;
 }
 
 @media (max-width:950px) {
